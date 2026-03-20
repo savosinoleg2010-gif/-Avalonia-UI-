@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\Avalonia UI Тема Мастер компоновки.csproj": {}
+    "c:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\Avalonia UI Тема Мастер компоновки.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\Avalonia UI Тема Мастер компоновки.csproj": {
+    "c:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\Avalonia UI Тема Мастер компоновки.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\Avalonia UI Тема Мастер компоновки.csproj",
+        "projectUniqueName": "c:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\Avalonia UI Тема Мастер компоновки.csproj",
         "projectName": "Avalonia UI Тема Мастер компоновки",
-        "projectPath": "C:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\Avalonia UI Тема Мастер компоновки.csproj",
+        "projectPath": "c:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\Avalonia UI Тема Мастер компоновки.csproj",
         "packagesPath": "C:\\Users\\Oleg\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\obj\\",
+        "outputPath": "c:\\Users\\Oleg\\Music\\-Avalonia-UI-\\Avalonia UI Тема Мастер компоновки\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Oleg\\AppData\\Roaming\\NuGet\\NuGet.Config"
@@ -37,6 +37,24 @@
       "frameworks": {
         "net8.0": {
           "targetAlias": "net8.0",
+          "dependencies": {
+            "Avalonia": {
+              "target": "Package",
+              "version": "[11.0.6, )"
+            },
+            "Avalonia.Desktop": {
+              "target": "Package",
+              "version": "[11.0.6, )"
+            },
+            "Avalonia.Diagnostics": {
+              "target": "Package",
+              "version": "[11.0.6, )"
+            },
+            "Avalonia.Themes.Fluent": {
+              "target": "Package",
+              "version": "[11.0.6, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",

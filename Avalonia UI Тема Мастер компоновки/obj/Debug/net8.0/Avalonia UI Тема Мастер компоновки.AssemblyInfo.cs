@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Avalonia UI Тема Мастер компоновки")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bff8c855ba39bcbfb7d078e2b597aaee7c8bca9d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Avalonia UI Тема Мастер компоновки")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Avalonia UI Тема Мастер компоновки")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
